@@ -20,14 +20,16 @@
 
 - 可计算数据（已知期货合约信息，可交割券信息，可交割券对应的收益率数据，根据可交割券ID可得到如下数据）*部分代码示例*
 
-	- 收益率	`var bondYieldToMaturity = response.ProductSpecific["BondYieldToMaturity"]["160002.IB"].Rate;`
-	- 全价	`var bondDirtyPrice = response.ProductSpecific["BondDirtyPrice"]["160002.IB"].Rate;`
-	- 净价	`var bondCleanPrice = response.ProductSpecific["BondCleanPrice"]["160002.IB"].Rate;`
-	- 转换因子	`var conversionFactor = response.ProductSpecific["ConversionFactor"]["160002.IB"].Rate;`
-	- 修正久期	`var bondYieldToMaturity = response.ProductSpecific["BondYieldToMaturity"]["160002.IB"].Rate;`
-	- IRR	`var irr = response.ProductSpecific["Irr"]["160002.IB"].Rate;`
-	- 基差	`var basis = response.ProductSpecific["Basis"]["160002.IB"].Rate;`
-	- 净基差	`var netBasis = response.ProductSpecific["NetBasis"]["160002.IB"].Rate;`
+	- 收益率(BondYieldToMaturity)	`var bondYieldToMaturity = response.ProductSpecific["BondYieldToMaturity"]["160002.IB"].Rate;`
+	- 全价(BondDirtyPrice)	`var bondDirtyPrice = response.ProductSpecific["BondDirtyPrice"]["160002.IB"].Rate;`
+	- 净价(BondCleanPrice)	`var bondCleanPrice = response.ProductSpecific["BondCleanPrice"]["160002.IB"].Rate;`
+	- 转换因子(ConversionFactor)	`var conversionFactor = response.ProductSpecific["ConversionFactor"]["160002.IB"].Rate;`
+	- 修正久期(BondYieldToMaturity)	`var bondYieldToMaturity = response.ProductSpecific["BondYieldToMaturity"]["160002.IB"].Rate;`
+	- IRR(Irr)	`var irr = response.ProductSpecific["Irr"]["160002.IB"].Rate;`
+	- 基差(Basis)	`var basis = response.ProductSpecific["Basis"]["160002.IB"].Rate;`
+	- 净基差(NetBasis)	`var netBasis = response.ProductSpecific["NetBasis"]["160002.IB"].Rate;`
+	- 应计利息（AiStart）	`var aiStart = response.ProductSpecific["AiStart"]["160002.IB"].Rate;`
+	- 期间付息（Coupon）	`var Coupon = response.ProductSpecific["Coupon"]["160002.IB"].Rate;`
 	- 收益率、全价、净价，三者已知其一可计算出其他两个数值
 
 - 注意事项
