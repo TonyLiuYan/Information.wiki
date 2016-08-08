@@ -4,5 +4,5 @@ Welcome to the Information wiki!
 
 字段| 类型 | 描述 | 示例|备注
 ---|---|---|---|---
-TradeId  | string  | 合约号|TF1612|q
+TradeId  | string  | 合约号|TF1612|
 
